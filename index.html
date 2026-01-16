@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--THIS PART IS FOR THE HEADER & NAVBAR. OUR INSTRUCTOR SHOWED US THE WAY TO DO THIS-->
+
+    <header>
+      <div class="navbar-container">
+        <div class="logo">
+          <img src="images/logo.png" alt="Chan Logo" />
+          <span>Chan's Portfolio</span>
+        </div>
+
+        <nav class="nav-links">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#work">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+      <!-- HOME SECTION -->
+
+      <section id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>This portfolio showcases my skills and projects.</p>
+
+        <!-- THIS IS THE VIDEO UPLOAD, ALTHOUGH THERE IS NO VIDEO IN IT AS I AM YET TO LEARN TO UPLOAD VIDEOS FROM DOCUMENTS -->
+
+        <video width="400" controls>
+          <source src="media/intro.mp4" type="video/mp4" />
+          Your browser does not support video.
+        </video>
+      </section>
+
+      <!--THIS IS TO SHOW WHAT WOULD BE IN THE ABOUT SECTION -->
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          My name is Chan. I am a beginner web development student learning HTML
+          and CSS to create beautiful and functional websites.
+        </p>
+
+        <!-- THIS SHOWS UP AS THE LISTS OF WHAT I AM LEARNING-->
+
+        <ul>
+          <li>Learning HTML</li>
+          <li>Learning CSS</li>
+          <li>Interested in Web Design</li>
+          <li>Basic Javascript</li>
+        </ul>
+      </section>
+
+      <!-- WORK OR PROJECTS SECTION... GOING WITH PROJECTS BECAUSE IT IS FEELS MORE NICER I GUESS -->
+      <section id="work">
+        <h2>My Projects</h2>
+
+        <!-- TABLE, USING THE EXAMPLE IN HTML BASICS PAGE 16 -->
+
+        <table border="1">
+          <tr>
+            <th>Project</th>
+            <th>Tools Used</th>
+            <th>Year</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Portfolio website</td>
+            <td>HTML& CSS</td>
+            <td>2026</td>
+            <td>In Progress</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- RESUME SECTION -->
+      <section id="resume">
+        <h2>Resume</h2>
+        <p>short info on resume.</p>
+
+        <ul>
+          <li>Web Development Student</li>
+          <li>Basic HTML Knowledge</li>
+          <li>Beginner Level Projects</li>
+        </ul>
+
+        <!-- LOCAL LINK -->
+        <a href="documents/resume.pdf" downloads> download pdf </a>
+      </section>
+
+      <!-- CONTACT SECTION USING HTML FORM -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="message">Message:</label><br />
+          <textarea id="message" name="message" rows="5"></textarea><br /><br />
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Chan's Portfolio All rights reserved</p>
+    </footer>
+  </body>
+</html>
